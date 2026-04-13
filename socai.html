@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SOCAI</title>
+  <style>
+    body {
+      background: white;
+      font-family: Arial;
+      text-align: center;
+      margin-top: 100px;
+    }
+
+    h1 {
+      font-size: 60px;
+      color: black;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      color: black;
+      margin-bottom: 40px;
+    }
+
+    button {
+      display: block;
+      margin: 10px auto;
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: black;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>SOCAI</h1>
+  <p>La IA del Futbol que te ayudara</p>
+
+  <button onclick="nuevoChat()">NUEVO CHAT</button>
+  <button onclick="club()">ELIGE TU CLUB</button>
+
+  <script>
+    function nuevoChat() {
+      alert("Función de chat próximamente ⚽");
+    }
+
+    function club() {
+      document.body.innerHTML = `
+        <h1>😈</h1>
+        <img src="https://i.imgur.com/UihTOUk.png">
+        <audio autoplay>
+          <source src="https://www.myinstants.com/media/sounds/scream.mp3">
+        </audio>
+      `;
+    }
+  </script>
+
+</body>
+</html>
